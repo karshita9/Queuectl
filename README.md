@@ -51,7 +51,8 @@ Python 3.12+
 Git installed on your system
 Installation Steps
 # Clone the repository
-git clone https://github.com/<your-username>/Queuectl.git
+git clone https://github.com/karshita9/Queuectl.git
+
 cd Queuectl
 # Create a virtual environment
 python -m venv venv
